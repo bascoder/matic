@@ -24,7 +24,7 @@
   "dependencies": {
     "col": "0.1.0",
     "rightclick": "0.7.1",
-    "underscore": "1.6.0"
+    "underscore": "1.13.8"
   },
   "devDependencies": {
     "sinon": "1.10.3",
